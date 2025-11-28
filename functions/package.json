@@ -1,0 +1,23 @@
+{
+  "name": "functions",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "lint": "eslint --ext .js .",
+    "build": "echo \"No build step\"",
+    "deploy": "firebase deploy --only functions:createUserAccount"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.5.0",
+    "firebase-functions": "^5.1.0",
+    "test": "file:.."
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0",
+    "eslint-plugin-promise": "^7.1.0"
+  }
+}

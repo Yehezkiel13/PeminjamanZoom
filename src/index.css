@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Animasi fade-out untuk pesan sukses */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* Versi langsung memudar */
+.animate-fade-out {
+  animation: fadeOut 2s ease-in-out forwards;
+}
+
+/* Versi delay: muncul dulu, lalu menghilang */
+.animate-fade-out-delay {
+  animation: fadeOut 0.5s ease-in-out forwards;
+  animation-delay: 1.5s;
+}
